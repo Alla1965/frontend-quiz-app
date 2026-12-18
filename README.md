@@ -6,7 +6,7 @@ An interactive quiz for practicing HTML, CSS, JavaScript, and accessibility. Eac
 
 [![Frontend Quiz App design preview. Click to try the quiz.](https://alla1965.github.io/frontend-quiz-app/preview.jpg)](https://alla1965.github.io/frontend-quiz-app/)
 
-## Try it in 30 seconds
+## Try it in 30 seconds 
 
 1. Choose **HTML**, select an answer, and move to the next question. Watch the progress bar advance.
 2. Switch to dark mode and reload the page. The app remembers your theme preference.
